@@ -1,0 +1,10 @@
+n=14 k=11 E=85 kissat => UNSAT total 4.9s | D=13:UNSAT:4.8s
+n=14 k=10 E=85 kissat => UNSAT total 0.3s | D=13:UNSAT:0.2s
+n=14 k=9 E=79 kissat => UNSAT total 175.0s | D=13:UNSAT:5.4s D=12:UNSAT:169.4s
+n=14 k=8 E=76 kissat => UNSAT total 283.3s | D=13:UNSAT:1.7s D=12:UNSAT:65.6s D=11:UNSAT:215.7s
+n=15 k=12 E=99 kissat => UNSAT total 7.8s | D=14:UNSAT:7.6s
+n=15 k=11 E=97 kissat => UNSAT total 31.6s | D=14:UNSAT:3.2s D=13:UNSAT:28.1s
+n=15 k=10 E=92 kissat => UNKNOWN total 621.0s | D=14:UNSAT:20.7s D=13:TIMEOUT/rc124:600.0s
+n=15 k=9 E=91 kissat => UNSAT total 9.5s | D=14:UNSAT:0.9s D=13:UNSAT:8.5s
+n=14 k=7 E=72 kissat => UNKNOWN total 639.5s | D=13:UNSAT:0.9s D=12:UNSAT:38.4s D=11:TIMEOUT/rc124:600.0s
+n=14 k=6 E=67 kissat => UNKNOWN total 1233.2s | D=13:UNSAT:0.4s D=12:UNSAT:32.5s D=11:TIMEOUT/rc124:600.0s D=10:TIMEOUT/rc124:600.0s

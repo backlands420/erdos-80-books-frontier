@@ -1,0 +1,26 @@
+n=11 k=1 E=21 kissat => SAT total 0.9s | D=10:UNSAT:0.1s D=9:UNSAT:0.2s D=8:UNSAT:0.2s D=7:UNSAT:0.1s D=6:SAT:0.1s verified m=21 tri=1..1 OK
+n=11 k=1 E=22 kissat => UNSAT total 2.5s | D=10:UNSAT:0.1s D=9:UNSAT:0.1s D=8:UNSAT:0.1s D=7:UNSAT:0.0s D=6:UNSAT:0.1s D=5:UNSAT:0.0s D=4:UNSAT:2.0s
+n=11 k=2 E=30 kissat => SAT total 2.8s | D=10:UNSAT:0.1s D=9:UNSAT:0.2s D=8:UNSAT:0.3s D=7:UNSAT:1.8s D=6:SAT:0.2s verified m=30 tri=1..2 OK
+n=11 k=2 E=31 kissat => UNSAT total 3.4s | D=10:UNSAT:0.1s D=9:UNSAT:0.1s D=8:UNSAT:0.1s D=7:UNSAT:0.9s D=6:UNSAT:2.0s
+n=11 k=3 E=36 kissat => SAT total 0.3s | D=10:UNSAT:0.1s D=9:UNSAT:0.1s D=8:SAT:0.1s verified m=36 tri=3..3 OK
+n=11 k=3 E=37 kissat => UNSAT total 1.9s | D=10:UNSAT:0.1s D=9:UNSAT:0.1s D=8:UNSAT:0.5s D=7:UNSAT:1.1s
+n=11 k=4 E=40 kissat => SAT total 0.4s | D=10:UNSAT:0.1s D=9:UNSAT:0.2s D=8:SAT:0.1s verified m=40 tri=3..4 OK
+n=11 k=4 E=41 kissat => UNSAT total 0.8s | D=10:UNSAT:0.1s D=9:UNSAT:0.1s D=8:UNSAT:0.6s
+n=11 k=5 E=42 kissat => SAT total 2.5s | D=10:UNSAT:0.2s D=9:UNSAT:1.8s D=8:SAT:0.4s verified m=42 tri=4..5 OK
+n=11 k=5 E=43 kissat => UNSAT total 2.4s | D=10:UNSAT:0.2s D=9:UNSAT:0.5s D=8:UNSAT:1.5s
+n=11 k=6 E=45 kissat => SAT total 0.5s | D=10:UNSAT:0.4s D=9:SAT:0.0s verified m=45 tri=5..6 OK
+n=11 k=6 E=46 kissat => UNSAT total 0.6s | D=10:UNSAT:0.1s D=9:UNSAT:0.5s
+n=11 k=7 E=48 kissat => SAT total 0.4s | D=10:UNSAT:0.2s D=9:SAT:0.1s verified m=48 tri=6..7 OK
+n=11 k=7 E=49 kissat => UNSAT total 0.8s | D=10:UNSAT:0.1s D=9:UNSAT:0.5s
+n=11 k=8 E=50 kissat => SAT total 0.1s | D=10:SAT:0.0s verified m=50 tri=7..8 OK
+n=11 k=8 E=51 kissat => UNSAT total 0.2s | D=10:UNSAT:0.1s
+n=12 k=2 E=37 kissat => UNSAT total 3.9s | D=11:UNSAT:0.1s D=10:UNSAT:0.1s D=9:UNSAT:0.2s D=8:UNSAT:0.8s D=7:UNSAT:2.6s
+n=12 k=3 E=41 kissat => UNSAT total 32.8s | D=11:UNSAT:0.1s D=10:UNSAT:0.2s D=9:UNSAT:5.9s D=8:UNSAT:7.0s D=7:UNSAT:19.4s
+n=12 k=4 E=49 kissat => UNSAT total 0.8s | D=11:UNSAT:0.1s D=10:UNSAT:0.2s D=9:UNSAT:0.3s
+n=12 k=5 E=48 kissat => SAT total 6.2s | D=11:UNSAT:0.6s D=10:UNSAT:5.4s D=9:SAT:0.1s verified m=48 tri=3..5 OK
+n=12 k=5 E=49 kissat => UNSAT total 28.7s | D=11:UNSAT:0.1s D=10:UNSAT:2.1s D=9:UNSAT:26.4s
+n=12 k=6 E=54 kissat => SAT total 1.0s | D=11:UNSAT:0.2s D=10:UNSAT:0.6s D=9:SAT:0.1s verified m=54 tri=6..6 OK
+n=12 k=6 E=55 kissat => UNSAT total 0.6s | D=11:UNSAT:0.2s D=10:UNSAT:0.3s
+n=12 k=7 E=56 kissat => UNSAT total 3.2s | D=11:UNSAT:0.3s D=10:UNSAT:2.8s
+n=12 k=8 E=61 kissat => UNSAT total 0.2s | D=11:UNSAT:0.1s
+n=12 k=9 E=61 kissat => UNSAT total 0.6s | D=11:UNSAT:0.6s
